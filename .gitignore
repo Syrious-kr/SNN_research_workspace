@@ -1,2 +1,15 @@
 .vscode/
 untitled.ipynb
+.ipynb_checkpoints/
+
+NeuroSim.cache/
+NeuroSim.hw/
+NeuroSim.ip_user_files/
+NeuroSim.runs/
+NeuroSim.sim/
+*.jou
+*.log
+*.str
+.Xil/
+data/
+log/
